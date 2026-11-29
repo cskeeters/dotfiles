@@ -41,10 +41,8 @@ gui:
       - '#cdd6f4'
     searchingActiveBorderColor:
       - '#f9e2af'
-
-  authorColors:
-    '*': '#b4befe'
-
+    authorColors:
+      '*': '#b4befe'
 customCommands:
   # LESS="RX" removes F from LESS defaults so that we don't return
   - key: "<c+a>"
