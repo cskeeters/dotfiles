@@ -22,7 +22,7 @@ context.sbeas.write=+sbeas
 calendar.holidays=full
 include ~/.config/task/holidays-2026.rc
 
-include ~/.taskrc_sync
+# include ~/.taskrc_sync
 
 # To use the default location of the XDG directories,
 # move this configuration file from ~/.taskrc to ~/.config/task/taskrc and update location config as follows:
