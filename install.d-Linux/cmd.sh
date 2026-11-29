@@ -5,6 +5,10 @@ if command -v rpm >/dev/null 2>&1; then
     link cmd/rpmbuild.snippets              .config/cmd
 fi
 
+if command -v yum >/dev/null 2>&1; then
+    link cmd/yum.snippets                   .config/cmd
+fi
+
 if command -v dnf >/dev/null 2>&1; then
     link cmd/dnf.snippets                   .config/cmd
 fi
@@ -28,8 +32,10 @@ link cmd/grub2.snippets                     .config/cmd
 link cmd/iptables.snippets                  .config/cmd
 link cmd/lsblk.snippets                     .config/cmd
 link cmd/mdadm.snippets                     .config/cmd
+link cmd/ionice.snippets                    .config/cmd
 link cmd/nvidia.snippets                    .config/cmd
 link cmd/proc.snippets                      .config/cmd
+link cmd/ss.snippets                        .config/cmd
 link cmd/systemctl.snippets                 .config/cmd
 link cmd/systemctl.sh                       .config/cmd
 link cmd/timedatectl.snippets               .config/cmd

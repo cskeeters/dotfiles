@@ -234,6 +234,7 @@ link cmd/git.snippets                       .config/cmd
 link cmd/git.sh                             .config/cmd
 link cmd/gnu.snippets                       .config/cmd
 link cmd/go.snippets                        .config/cmd
+link cmd/goose.snippets                     .config/cmd
 link cmd/huggingface.snippets               .config/cmd
 link cmd/huggingface.sh                     .config/cmd
 link cmd/khard.snippets                     .config/cmd
@@ -244,6 +245,7 @@ link cmd/luarocks.snippets                  .config/cmd
 link cmd/man.snippets                       .config/cmd
 link cmd/man.sh                             .config/cmd
 link cmd/mbsync.snippets                    .config/cmd
+link cmd/nice.snippets                      .config/cmd
 link cmd/neomutt.snippets                   .config/cmd
 link cmd/neomutt.sh                         .config/cmd
 link cmd/notmuch.snippets                   .config/cmd
@@ -255,6 +257,7 @@ link cmd/pass.sh                            .config/cmd
 link cmd/pimsync.snippets                   .config/cmd
 link cmd/python.snippets                    .config/cmd
 link cmd/pyvenv.snippets                    .config/cmd
+link cmd/rage.snippets                      .config/cmd
 link cmd/restic.snippets                    .config/cmd
 link cmd/restic.sh                          .config/cmd
 link cmd/rg.snippets                        .config/cmd
