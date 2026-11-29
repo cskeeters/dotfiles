@@ -1,5 +1,5 @@
 return {
-    enabled = true,
+    enabled = false,
     -- Local development checkout of the errata.nvim fork.
     dir = "~/working/errata.nvim",
     name = "errata.nvim",
