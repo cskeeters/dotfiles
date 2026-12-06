@@ -385,6 +385,14 @@ snippet date datetime (Specify)
 		day: 1,
 	)
 
+snippet blank Blank Line (for user completion)
+	#let blank(width:2in) = {
+		box(width: width, line(stroke: .5pt, length: 100%))
+	}
+	This #blank()
+	Last #blank()
+
+
 snippet date_format datetime Format
 	d.display("[day padding:zero]-[month repr:short]-[year]")
 
@@ -524,6 +532,28 @@ snippet chapter_details Chapter (Heading Level 1) Details
 
 snippet page_number Page Number
 	#counter(page).display
+
+
+## TUTORIAL
+
+snippet tutorial_form_blank Blank Form (Tutoral)
+	#let blank(width:2in) = {
+		box(width: width, line(stroke: .5pt, length: 100%))
+	}
+
+	#block(width: 2in)[
+		#set par(spacing: 7pt)
+
+		First: #blank(width: 1fr)
+
+		Last: #blank(width: 1fr)
+
+		Sex: #blank(width: 1fr)
+
+		Age: #blank(width: 1fr)
+	]
+
+	Dated this #blank(width: 20pt) day of #blank(width: 72pt), 20#blank(width: 15pt).
 
 ## TEMPLATES
 
