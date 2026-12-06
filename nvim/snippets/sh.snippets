@@ -32,6 +32,16 @@ snippet heredoc Heredoc variable assignment
 snippet var_default Variable with Default
 	${1:V}=\${${1}:-${2:default}}
 
+
+snippet tutorial_nameref Tutorial Name Reference
+	target="Hello, World!"
+	local -n ref=target
+
+	echo "$ref"        # Outputs: Hello, World!
+
+	ref="New Value"    # Modifies 'target' directly
+	echo "$target"     # Outputs: New Value
+
 snippet tutorial_indexed_array Tutorial Indexed Array
 	declare -a FOO #define
 	FOO=("hello" "world") #init
@@ -40,6 +50,11 @@ snippet tutorial_indexed_array Tutorial Indexed Array
 
 	echo Count: ${#FOO[@]}
 	for F in "${FOO[@]}"; do
+		echo "$F"
+	done
+
+	for I in "${!FOO[@]}"; do
+		F=${FOO[$I]
 		echo "$F"
 	done
 
@@ -172,6 +187,9 @@ snippet echo_stderr Output to stderr
 snippet stderr_to_stdout Redirect stderr to stdout
 	2>&1
 
+snippet stderr_and_stdout Redirect stderr and stdout
+	&>
+
 snippet mod_fd Modifiy stdout
 	exec 1> logfile.txt
 	echo "hi"
@@ -195,6 +213,12 @@ snippet ansi_color_sed Color via sed (ANSI VT100)
 	echo "SHELL: $SHELL" | gsed -re $'s/([^:]*)/\033[35m\\1\033[0m/'
 
 ## SPECIALTY
+
+snippet pipestatus PIPESTATUS
+	# false | true | false
+	printf "%s " "${PIPESTATUS[@]}"
+	# 1 0 1
+
 
 snippet gnu_coreutils GNU coreutils
 	if [[ $(uname) == "Darwin" ]]; then

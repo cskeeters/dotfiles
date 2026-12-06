@@ -31,7 +31,11 @@ snippet log
 	log.Printf("${1:here}")
 snippet err
 	if err != nil {
-		log.Fatal(err)
+		fmt.Errorf("Error : %w", err);
+	}
+snippet errl
+	if err != nil {
+		log.Fatalf("Error : %v", err)
 	}
 snippet append
 	${1:slice} = append(${1}, ${2:value})

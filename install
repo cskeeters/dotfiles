@@ -234,6 +234,7 @@ link cmd/git.snippets                       .config/cmd
 link cmd/git.sh                             .config/cmd
 link cmd/gnu.snippets                       .config/cmd
 link cmd/go.snippets                        .config/cmd
+link cmd/goose.snippets                     .config/cmd
 link cmd/huggingface.snippets               .config/cmd
 link cmd/huggingface.sh                     .config/cmd
 link cmd/khard.snippets                     .config/cmd
@@ -256,6 +257,7 @@ link cmd/pass.sh                            .config/cmd
 link cmd/pimsync.snippets                   .config/cmd
 link cmd/python.snippets                    .config/cmd
 link cmd/pyvenv.snippets                    .config/cmd
+link cmd/rage.snippets                      .config/cmd
 link cmd/restic.snippets                    .config/cmd
 link cmd/restic.sh                          .config/cmd
 link cmd/rg.snippets                        .config/cmd
@@ -298,7 +300,8 @@ link opencode/opencode.jsonc .config/opencode
 link urlscan .config
 link zot/config.json .local/state/zot
 link zot/models.json .local/state/zot
-link goose/config.yaml .config/goose
+link goose/config.yaml                  .config/goose
+link goose/custom_providers/basalt.json .config/goose/custom_providers
 
 link w3m/keymap .w3m
 link w3m/config .w3m

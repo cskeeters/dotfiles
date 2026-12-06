@@ -10,7 +10,9 @@ exists() {
 DOTFILES=$(dirname $(dirname $(realpath ~/.bashrc)))
 
 # Don't display ^C characters
-stty -echoctl
+if [[ $- == *i* ]]; then
+    stty -echoctl
+fi
 
 #### Common Shell tools
 umask 002
@@ -273,6 +275,11 @@ if exists mise; then
     eval "$(mise activate bash)"
 fi
 
+#### goose
+
+export OPENAI_API_KEY="dummy"
+export BASALT_API_KEY="dummy"
+
 
 #### Backblaze B2
 
@@ -287,6 +294,10 @@ fi
 #### pinentry
 
 export PINENTRY_PROGRAM=pinentry-tty
+
+#### passage(rage)
+
+export PASSAGE_AGE=rage
 
 #### Override edit-and-execute-command
 
