@@ -1,7 +1,7 @@
 {
-  "provider": "ollama",
-  "model": "qwen3.8:27b-mtp-bf16",
+  "provider": "basalt",
+  "model": "qwen4-35b-a3b",
   "reasoning": "",
   "theme": "",
-  "last_changelog_shown": "0.4.19"
+  "last_changelog_shown": "0.4.69"
 }
