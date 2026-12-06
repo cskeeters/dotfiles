@@ -12,6 +12,8 @@ snippet bcst_student_tdf bcst: Student TDF
 
 snippet bcst_loginctl_student bcst: LoginCtl Student
 	sudo chmod 666 /dev/mixer /dev/dsp /dev/snd/controlC*
+	chmod 666 $XAUTHORITY
+	chmod 777 $XDG_RUNTIME_DIR
 	xhost +
 	sudo -Eu student /opt/AMS2/local/bin/loginctl
 snippet bcst_loginctl_instructor bcst: LoginCtl Instructor
@@ -21,6 +23,9 @@ snippet bcst_loginctl_scenario bcst: LoginCtl Scenario
 	xhost +
 	sudo -Eu scenario /opt/AMS2/local/bin/loginctl
 snippet bcst_loginctl_simdriver bcst: LoginCtl Sim-Driver
+	sudo chmod 666 /dev/mixer /dev/dsp /dev/snd/controlC*
+	chmod 666 $XAUTHORITY
+	chmod 777 $XDG_RUNTIME_DIR
 	xhost +
 	sudo -Eu simdriver /opt/AMS2/local/bin/loginctl
 
