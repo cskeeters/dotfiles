@@ -1,4 +1,22 @@
+GOOSE_CONTEXT_LIMIT: 262144
+GOOSE_AUTO_COMPACT_THRESHOLD: 0.75
 GOOSE_TELEMETRY_ENABLED: false
+
+OLLAMA_HOST: http://hyde:11434
+
+active_provider: basalt
+
+providers:
+  ollama:
+    enabled: false
+    model: qwen3.8:27b-mtp-bf16
+    configured: true
+  basalt:
+    enabled: true
+    model: qwen4-35b-a3b
+    # model: Qwen3.8-Flash-Next NVIDIA-NVFP4
+    configured: true
+
 extensions:
   scheduler:
     enabled: true
@@ -123,10 +141,3 @@ extensions:
     display_name: Tutorial
     timeout: 300
     bundled: true
-OLLAMA_HOST: http://hyde:11434
-active_provider: ollama
-providers:
-  ollama:
-    enabled: true
-    model: qwen3.8:27b-mtp-bf16
-    configured: true

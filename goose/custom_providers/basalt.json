@@ -1,0 +1,22 @@
+{
+  "name": "basalt",
+  "engine": "openai",
+  "display_name": "Basalt (hyde)",
+  "base_url": "http://hyde:8080",
+  "api_key_env": "BASALT_API_KEY",
+  "supports_streaming": true,
+  "models": [
+    {
+      "name": "qwen3.8-flash-next",
+      "context_limit": 262144
+    },
+    {
+      "name": "qwen4-35b-a3b",
+      "context_limit": 262144
+    },
+    {
+      "name": "qwen3.8-27b",
+      "context_limit": 262144
+    }
+  ]
+}
