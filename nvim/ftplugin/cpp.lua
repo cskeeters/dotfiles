@@ -1,8 +1,11 @@
 -- Disable default java.vim
 vim.b.did_ftplugin = 1
 
--- vim.bo.formatprg='astyle -s4pb'
-vim.bo.commentstring = '// %s'
+-- vim.opt_local.formatprg = "astyle -s4pb"
+-- vim.opt_local.formatprg = "clang-format"
+vim.opt_local.commentstring = '// %s'
+
+vim.opt_local.cinoptions:append("g0")
 
 -- limit man pages to section 2 (System Calls) and 3 (Library Functions)
 vim.bo.keywordprg = "man -s 2:3"
