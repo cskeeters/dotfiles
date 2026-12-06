@@ -83,6 +83,7 @@ FIXME
 FMT
 FOUO
 FSO
+Fi
 FlexLM
 FriendlyElec
 GATR
@@ -90,6 +91,7 @@ GDIT
 GND
 GTS
 Gaddy
+GbE
 Geospatial
 Ghostscript
 Grapher
@@ -151,6 +153,7 @@ Nunios
 OAuth2
 ODP
 ODPs
+ONT
 OOB
 OSCAL
 OSI
@@ -232,6 +235,7 @@ TUI
 TYN
 Tellabs
 Tinymist
+Tri
 Trixie
 Tx
 TxD
@@ -247,6 +251,7 @@ WAWF
 WEG
 WSEP
 Wetstone
+Wi
 Wireshark
 X11
 XOFF
