@@ -13,7 +13,6 @@
     "basalt": {
       "baseUrl": "http://hyde:8080/v1",
       "api": "openai",
-      "auth": "none",
       "models": [
         {
           "id": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
