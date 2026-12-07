@@ -368,6 +368,7 @@ return {
         vim.lsp.enable('harper_ls')
 
         vim.lsp.config('yamlls', {
+            on_attach = on_attach,
             settings = {
                 yaml = {
                     validate = true,
@@ -376,16 +377,6 @@ return {
                         enable = false,
                         url = "",
                     },
-                    -- manually select schemas
-                    schemas = {
-                        ['/Users/chad/RCC/schema/expense_schema.json'] = 'expense*.yml',
-                        -- ['/Users/chad/RCC/schema/invoice_schema.json'] = 'invoice*.yml',
-                        ['/Users/chad/RCC/schema/financials_schema.json'] = 'financials.yml',
-                        ['/Users/chad/RCC/schema/test.json'] = 'test*.yml',
-                        -- ['https://json.schemastore.org/kustomization.json'] = 'kustomization.{yml,yaml}',
-                        -- ['https://raw.githubusercontent.com/docker/compose/master/compose/config/compose_spec.json'] = 'docker-compose*.{yml,yaml}',
-                        -- ["https://raw.githubusercontent.com/datreeio/CRDs-catalog/main/argoproj.io/application_v1alpha1.json"] = "argocd-application.yaml",
-                    }
                 }
             }
         })
