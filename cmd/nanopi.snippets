@@ -1,0 +1,2 @@
+snippet nanopi_show_temps nanopi: Show sensor temps
+	paste <(cat /sys/class/thermal/thermal_zone*/type) <(cat /sys/class/thermal/thermal_zone*/temp) | awk '{printf "%-20s %.1f°C\n", $1, $2/1000}'
