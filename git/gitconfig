@@ -141,6 +141,7 @@
 
 [core]
 	sshCommand = ssh -q
+	whitespace = tab-in-indent,blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 	#pager = delta
 
 [interactive]
@@ -156,6 +157,7 @@
 
 [diff]
 	colorMoved = default
+	wsErrorHighlight = all
 
 [advice]
 	detachedHead = false

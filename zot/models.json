@@ -9,6 +9,34 @@
           "contextWindow": 262144
         }
       ]
+    },
+    "basalt": {
+      "baseUrl": "http://hyde:8080/v1",
+      "api": "openai",
+      "models": [
+        {
+          "id": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
+          "name": "Qwen 3.8 Flash-Next (NVFP4-DQ6_K)",
+          "reasoning": true,
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "Qwen 4 35B-A3B (NVFP4)",
+          "reasoning": true,
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        },
+        {
+          "id": "qwen3.8-27b",
+          "name": "Qwen 3.8 27B (QUASAR-NVFP4)",
+          "reasoning": true,
+          "contextWindow": 262144,
+          "maxTokens": 32768
+        }
+      ]
     }
+
   }
 }
