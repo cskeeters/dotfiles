@@ -268,11 +268,11 @@ if exists mise; then
     eval "$(mise activate bash)"
 fi
 
-#### goose
+#### goose/zot api keys
 
-export OPENAI_API_KEY="dummy"
-export BASALT_API_KEY="dummy"
-
+if [[ -r ~/apikeys.sh ]]; then
+  source ~/apikeys.sh
+fi
 
 #### Backblaze B2
 
