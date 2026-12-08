@@ -10,7 +10,7 @@ exists() {
 DOTFILES=$(dirname $(dirname $(realpath ~/.bashrc)))
 
 # Don't display ^C characters
-if [[ $- == *i* ]]; then
+if [[ -t 0 && -t 1 ]]; then
     stty -echoctl
 fi
 
