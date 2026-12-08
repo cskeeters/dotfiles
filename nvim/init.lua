@@ -537,7 +537,7 @@ require("lazy").setup({
 -- unnamedplus affects the linux clipboard
 -- unnamed affects the linux primary selection (middleclick)
 
-        vim.opt.clipboard='unnamedplus'
+vim.opt.clipboard='unnamedplus'
 if vim.env.TMUX then
     vim.g.clipboard = {
         name = "tmux",
