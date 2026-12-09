@@ -1,5 +1,5 @@
 snippet taskwarrior_add task: Add with Due Date
-	task add due:${1:tw_date()}+17h
+	task add ${1} ${2:tw_tags()} ${3:tw_date_cob_opt()}
 
 snippet taskwarrior_next task: Next Tasks
 	task next

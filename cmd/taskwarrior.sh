@@ -62,7 +62,33 @@ tw_date() {
     # date
 }
 
+tw_date_cob_opt() {
+    if [[ "$1" != "" ]]; then
+        # GNU Date can only parse ISO 8601 extended (2026-02-08T23:00:00Z)
+        # task export     exports ISO 8601 basic    (20260208T230000Z)
+        BASIC=$(task uuid:${VALUES[1]} export | jq -r '.[0].due')
+        EXTENDED=$(echo "$BASIC" | $GSED -nre 's/^(....)(..)(..)T(..)(..)(..)Z/\1-\2-\3T\4:\5:\6Z/p')
+        DAY=$($GDATE -d "$EXTENDED" +'%Y-%m-%d')
+
+        DATE=$(/usr/local/bin/date_picker "$DAY")
+    else
+        DATE=$(/usr/local/bin/date_picker)
+    fi
+
+    if [[ $? == 0 ]]; then
+        echo "due:$DATE+17h"
+    else
+        echo ""
+    fi
+}
+
+
 tw_context() {
     ( echo none; cat ~/.config/task/taskrc | $GSED -nre 's/^context\.([^\.]+).*/\1/p' | sort | uniq ) | \
         fzf --prompt "CONTEXT> "
+}
+
+tw_tags() {
+    task +TAGGED export | jq -r '.[].tags[]' | sort | uniq | \
+        FZF_DEFAULT_OPTS="$FZF_NO_PREVIEW_OPTS" fzf -m --prompt "TAGS> " | sed 's/.*/+&/'
 }
