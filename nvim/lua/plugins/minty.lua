@@ -1,4 +1,4 @@
-# Color Picker
+-- Color Picker
 return {
     enabled = false,
     "nvzone/minty",
