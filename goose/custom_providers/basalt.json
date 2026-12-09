@@ -2,7 +2,7 @@
   "name": "basalt",
   "engine": "openai",
   "display_name": "Basalt (hyde)",
-  "base_url": "http://hyde:8080",
+  "base_url": "http://bcst.dev:8080",
   "api_key_env": "BASALT_API_KEY",
   "supports_streaming": true,
   "models": [
