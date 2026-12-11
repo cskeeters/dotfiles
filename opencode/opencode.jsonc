@@ -44,8 +44,8 @@
       },
       "models": {
         "qwen3.8-flash-next": {
-          "modelID": "qwen3.8-flash-next",
-          "name": "Qwen 3.8 Flash-Next (NVFP4-DQ6_K)",
+          "modelID": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
+          "name": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
           "capabilities": {
             "tools": true,
             "input": ["text"],
@@ -190,7 +190,7 @@
       },
     },
   },
-  "model": "hyde/qwen3.8:27b-mtp-bf16-262144",
+  "model": "basalt/Qwen3.8-Flash-Next NVIDIA-NVFP4",
   "permissions": [
     { "action": "websearch", "resource": "*", "effect": "allow" },
     { "action": "websearch_cited", "resource": "*", "effect": "allow" }, // depending on the plugin's tool name
