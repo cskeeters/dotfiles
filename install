@@ -230,6 +230,7 @@ link cmd/docker.sh                          .config/cmd
 link cmd/docker.snippets                    .config/cmd
 link cmd/faketime.snippets                  .config/cmd
 link cmd/find.snippets                      .config/cmd
+link cmd/ghostty.snippets                   .config/cmd
 link cmd/git.snippets                       .config/cmd
 link cmd/git.sh                             .config/cmd
 link cmd/gnu.snippets                       .config/cmd
