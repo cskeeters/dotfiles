@@ -38,8 +38,8 @@
       "name": "Basalt (Hyde)",
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-          "baseURL": "http://192.168.20.11:8080/v1",
-          "apiKey": "dummy",
+          "baseURL": "http://bcst.dev:8080/v1",
+          "apiKey": "{env:BASALT_API_KEY}",
           "timeout": 60000000
       },
       "models": {
