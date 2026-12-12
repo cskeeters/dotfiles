@@ -1,0 +1,12 @@
+#!/bin/bash
+# Omarchy theme-set hook: reload the theme of any running bfm instances.
+#
+# Install as ~/.config/omarchy/hooks/theme-set.d/bfm
+# (Omarchy runs every file in theme-set.d/ with bash, passing the new
+# theme name as $1.)
+#
+# bfm resolves its palette from the active Omarchy theme on SIGUSR1, so
+# signalling running processes is all this takes.
+
+# -x matches the process name exactly (bfm), avoiding false positives
+pkill -USR1 -x bfm 2>/dev/null || true

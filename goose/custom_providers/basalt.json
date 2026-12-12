@@ -2,7 +2,7 @@
   "name": "basalt",
   "engine": "openai",
   "display_name": "Basalt (hyde)",
-  "base_url": "http://hyde:8080",
+  "base_url": "http://bcst.dev:8080",
   "api_key_env": "BASALT_API_KEY",
   "supports_streaming": true,
   "models": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "qwen4-35b-a3b",
-      "context_limit": 262144
+      "context_limit": 1048576
     },
     {
       "name": "qwen3.8-27b",

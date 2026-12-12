@@ -38,14 +38,14 @@
       "name": "Basalt (Hyde)",
       "package": "@opencode/ai/providers/openai-compatible",
       "settings": {
-          "baseURL": "http://192.168.20.11:8080/v1",
-          "apiKey": "dummy",
+          "baseURL": "http://bcst.dev:8080/v1",
+          "apiKey": "{env:BASALT_API_KEY}",
           "timeout": 60000000
       },
       "models": {
         "qwen3.8-flash-next": {
-          "modelID": "qwen3.8-flash-next",
-          "name": "Qwen 3.8 Flash-Next (NVFP4-DQ6_K)",
+          "modelID": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
+          "name": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
           "capabilities": {
             "tools": true,
             "input": ["text"],
@@ -65,7 +65,7 @@
             "output": ["text"]
           },
           "limit": {
-            "context": 262144,
+            "context": 1048576,
             "output": 32768
           }
         },
@@ -190,7 +190,7 @@
       },
     },
   },
-  "model": "hyde/qwen3.8:27b-mtp-bf16-262144",
+  "model": "basalt/Qwen3.8-Flash-Next NVIDIA-NVFP4",
   "permissions": [
     { "action": "websearch", "resource": "*", "effect": "allow" },
     { "action": "websearch_cited", "resource": "*", "effect": "allow" }, // depending on the plugin's tool name
