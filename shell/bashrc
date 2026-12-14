@@ -30,14 +30,6 @@ export HISTCONTROL=erasedups
 # Less
 export LESS="FRX"
 
-if [[ $- == *i* ]]; then
-    # Setup colors in case this is a terminal
-    COLOR_SCRIPT=$DOTFILES/offline/base16-shell/scripts/base16-default-dark.sh
-    if [[ -r "$COLOR_SCRIPT" ]]; then
-        source "$COLOR_SCRIPT"
-    fi
-fi
-
 # https://support.apple.com/en-us/HT208050
 export BASH_SILENCE_DEPRECATION_WARNING=1
 
@@ -55,6 +47,11 @@ if [[ -d /opt/homebrew ]]; then
     export PATH="$BREW_PREFIX/bin:$PATH"
     export PATH="$BREW_PREFIX/sbin:$PATH"
 fi
+
+# uv, omaterm
+export PATH="$PATH:$HOME/.local/bin"
+
+omaterm --apply
 
 if exists vim; then
     export VISUAL='vim'
