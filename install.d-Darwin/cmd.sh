@@ -8,6 +8,7 @@ link cmd/checksum.snippets                  .config/cmd
 link cmd/chflags.snippets                   .config/cmd
 link cmd/diskutil.snippets                  .config/cmd
 link cmd/diskutil.sh                        .config/cmd
+link cmd/dscacheutil.snippets               .config/cmd
 link cmd/gnu.snippets                       .config/cmd
 link cmd/launchctl.snippets                 .config/cmd
 link cmd/launchctl.sh                       .config/cmd
