@@ -179,6 +179,9 @@ snippet cd_to cd to script's directory
 snippet pf
 	printf "${0}\n"
 
+snippet install: install: Install executable
+	install --owner ${1:root} --group ${2:root} --mode ${3:755} -t "${4:/usr/bin}" "${5:nvim}"
+
 ## I/O
 
 snippet echo_stderr Output to stderr

@@ -1,0 +1,6 @@
+snippet dscacheutil_resolve dscacheutil: Resolve Domain
+	dscacheutil -q host -a name ${1:domain:example.com}
+snippet dscacheutil_resolve_ip dscacheutil: Resolve IP
+	dscacheutil -q host -a ip_address ${1:ip:8.8.8.8}
+snippet dscacheutil_flushcache dscacheutil: Flush DNS Cache
+	dscacheutil -flushcache

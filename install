@@ -227,6 +227,7 @@ link cmd/bind.snippets                      .config/cmd
 link cmd/beet.snippets                      .config/cmd
 link cmd/cargo.snippets                     .config/cmd
 link cmd/curl.snippets                      .config/cmd
+link cmd/dig.snippets                       .config/cmd
 link cmd/docker.sh                          .config/cmd
 link cmd/docker.snippets                    .config/cmd
 link cmd/faketime.snippets                  .config/cmd
@@ -239,6 +240,7 @@ link cmd/go.snippets                        .config/cmd
 link cmd/goose.snippets                     .config/cmd
 link cmd/huggingface.snippets               .config/cmd
 link cmd/huggingface.sh                     .config/cmd
+link cmd/install.snippets                   .config/cmd
 link cmd/khard.snippets                     .config/cmd
 link cmd/khard.sh                           .config/cmd
 link cmd/kill.snippets                      .config/cmd

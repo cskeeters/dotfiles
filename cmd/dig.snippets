@@ -1,0 +1,16 @@
+snippet dig_lookup dig: Simple Lookup
+	dig +short ${1:domain:example.com}
+snippet dig_lookup_detailed dig: Detailed lookup
+	dig +noall +answer ${1:domain:example.com}
+snippet dig_lookup_type dig: Lookup by Type
+	dig +short ${1:domain:example.com} ${2:TYPE:MX}
+snippet dig_lookup_server dig: Lookup on Server
+	dig @${2:DNSSERVER:9.9.9.9} ${1:domain:example.com}
+snippet dig_lookup_reverse dig: Reverse Lookup (PTR)
+	dig -x ${1:IP:8.8.8.8}
+snippet dig_soa dig: Show SOA
+	dig +nssearch ${1:domain:example.com}
+snippet dig_trace dig: Trace Path (iterative queries)
+	dig +trace ${1:domain:example.com}
+snippet dig_port dig: Lookup via TCP
+	dig +tcp -p port @${2:DNSSERVER:9.9.9.9} ${1:domain:example.com}
