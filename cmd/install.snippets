@@ -1,0 +1,2 @@
+snippet install: install: Install executable
+	install --owner ${1:OWNER;root} --group ${2:GROUP;root} --mode ${3:MODE;755} -t "${4:DESTINATION:/usr/bin;/usr/bin}" "${5:FILE:nvim}"

@@ -240,6 +240,7 @@ link cmd/go.snippets                        .config/cmd
 link cmd/goose.snippets                     .config/cmd
 link cmd/huggingface.snippets               .config/cmd
 link cmd/huggingface.sh                     .config/cmd
+link cmd/install.snippets                   .config/cmd
 link cmd/khard.snippets                     .config/cmd
 link cmd/khard.sh                           .config/cmd
 link cmd/kill.snippets                      .config/cmd
